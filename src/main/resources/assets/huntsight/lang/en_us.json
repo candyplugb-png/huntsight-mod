@@ -1,0 +1,24 @@
+{
+  "item.huntsight.bounty_token": "Bounty Token",
+  "item.huntsight.bounty_token.tooltip1": "Dropped by Wither and Elder Guardian",
+  "item.huntsight.bounty_token.tooltip2": "Right-click to become a Bounty Carrier",
+  "item.huntsight.bounty_token.tooltip3": "Grants 5s of Dark Sight Boost",
+  "item.huntsight.bounty_token.already_carrying": "You are already carrying a Bounty!",
+  "item.huntsight.bounty_token.picked_up": "Bounty Token acquired — Dark Sight Boost activated!",
+
+  "item.huntsight.sealed_dark_sight_boost": "Sealed Dark Sight Boost",
+  "item.huntsight.sealed_dark_sight_boost.tooltip1": "Contains captured supernatural energy",
+  "item.huntsight.sealed_dark_sight_boost.tooltip2": "Refills +1 second of Dark Sight Boost",
+  "item.huntsight.sealed_dark_sight_boost.tooltip3": "Requires Bounty Token to use",
+  "item.huntsight.sealed_dark_sight_boost.no_bounty": "You must be carrying a Bounty Token!",
+  "item.huntsight.sealed_dark_sight_boost.full": "Dark Sight Boost is already full!",
+  "item.huntsight.sealed_dark_sight_boost.used": "+1s Dark Sight Boost restored",
+
+  "effect.huntsight.dark_sight": "Dark Sight",
+  "effect.huntsight.bounty_carrier": "Bounty Carrier",
+
+  "key.huntsight.toggle_dark_sight": "Toggle Dark Sight",
+  "key.categories.huntsight": "HuntSight",
+
+  "itemGroup.huntsight": "HuntSight"
+}

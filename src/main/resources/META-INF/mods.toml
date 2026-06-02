@@ -1,0 +1,31 @@
+modLoader="javafml"
+loaderVersion="[47,)"
+license="MIT"
+
+[[dependencies.huntsight]]
+    modId="forge"
+    mandatory=true
+    versionRange="[47.2.0,)"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.huntsight]]
+    modId="minecraft"
+    mandatory=true
+    versionRange="[1.20.1,1.21)"
+    ordering="NONE"
+    side="BOTH"
+
+[[mods]]
+    modId="huntsight"
+    version="1.0.0"
+    displayName="HuntSight — Dark Sight & Bounty"
+    description='''
+Adds Dark Sight and Bounty Token mechanics from Hunt: Showdown 1896.
+Press Z to activate Dark Sight. Kill bosses (Wither, Elder Guardian) for Bounty Tokens.
+Pick up a Bounty Token to unlock Dark Sight Boost and Instinct.
+'''
+    logoFile="huntsight.png"
+    authors="HuntSightMod"
+    displayURL="https://github.com/YOUR_USERNAME/huntsight-mod"
+    [[mods.iconFile]]

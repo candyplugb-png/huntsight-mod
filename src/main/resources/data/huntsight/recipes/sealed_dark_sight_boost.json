@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " N ",
+    "NBN",
+    " N "
+  ],
+  "key": {
+    "N": { "item": "minecraft:nether_star" },
+    "B": { "item": "minecraft:blaze_rod" }
+  },
+  "result": {
+    "item": "huntsight:sealed_dark_sight_boost",
+    "count": 4
+  }
+}
